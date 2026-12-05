@@ -1,0 +1,28 @@
+name: AWGuilds
+version: 1.0.0
+main: pl.awguilds.AWGuilds
+api-version: '1.21'
+description: Gildie, serca gildii i wojny dla serwera survival
+commands:
+  g:
+    description: Komendy gildii
+    aliases: [gildia]
+    usage: /g pomoc
+  spawn:
+    description: Teleportacja na spawn
+  home:
+    description: Teleportacja do domu
+  sethome:
+    description: Ustaw dom
+  tpa:
+    description: Prośba o teleportację do gracza
+  tpaccept:
+    description: Akceptuj teleportację
+  tpdeny:
+    description: Odrzuć teleportację
+  awg:
+    description: Administracja AW Guilds
+    permission: awguilds.admin
+permissions:
+  awguilds.admin:
+    default: op

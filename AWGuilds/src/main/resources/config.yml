@@ -1,0 +1,63 @@
+# ===== AW Guilds =====
+world:
+  border-size: 5000        # 0 = nie ustawiaj granicy
+
+spawn:
+  radius: 40               # strefa spawnu: kwadrat o boku 2*radius+1 wokół spawnu świata
+
+teleport:
+  warmup-seconds: 3
+  tpa-expire-seconds: 60
+
+chat:
+  tag-prefix: true
+
+pvp:
+  outside-war: true        # false = PvP między gildiami tylko podczas wojny
+
+guild:
+  min-members: 3
+  start-slots: 3
+  max-slots: 10
+  max-territory-level: 10  # 15x15 + 10*8 = 95x95
+  min-tag-length: 2
+  max-tag-length: 5
+  found-radius: 30         # współzałożyciele muszą stać w tym promieniu
+  invite-expire-seconds: 120
+  min-heart-distance: 110  # musi być >= 2*(7+4*max-territory-level)+1 = 95, żeby claimy się nie nakładały
+  min-spawn-distance: 100
+  create-cost:
+    DIAMOND: 8
+    IRON_BLOCK: 8
+    GOLD_BLOCK: 4
+
+upgrades:
+  slot-cost:               # za każde dodatkowe miejsce
+    DIAMOND: 8
+  territory-cost:          # mnożone przez (aktualny poziom + 1)
+    DIAMOND: 4
+    IRON_BLOCK: 4
+
+heart:
+  max-hp: 1000
+  regen-hp: 1
+  regen-interval-seconds: 300
+  heal-item: GLISTERING_MELON_SLICE
+  heal-amount: 5
+  damage-player: 5         # uderzenie ręką/mieczem
+  damage-projectile: 5     # strzała itp.
+  damage-tnt: 40           # wybuch TNT
+  move-cooldown-hours: 24
+  move-cost:
+    DIAMOND: 16
+
+war:
+  timezone: Europe/Warsaw
+  notice-hours: 15
+  window-start-hour: 16    # start wojny od tej godziny (włącznie)
+  window-end-hour: 24      # do tej godziny (wyłącznie)
+  duration-minutes: 60
+  protection-minutes: 15
+  min-members-to-declare: 3
+  cost:
+    DIAMOND: 16
